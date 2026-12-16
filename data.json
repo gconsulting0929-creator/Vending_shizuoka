@@ -6,15 +6,15 @@
     "humidity": "気象庁",
     "wbgt": "環境省"
   },
-  "temperature": 12.3,
-  "humidity": 61.0,
-  "weatherObservedAt": "2026-12-16T12:20:00+09:00",
+  "temperature": 10.6,
+  "humidity": 73.0,
+  "weatherObservedAt": "2026-12-16T23:40:00+09:00",
   "wbgt": 22.0,
   "wbgtObservedAt": "2026-10-22T00:00:00+09:00",
   "wbgtClass": 1,
   "wbgtQuality": 4.0,
-  "updatedAt": "2026-12-16T12:32:48+09:00",
+  "updatedAt": "2026-12-16T23:47:57+09:00",
   "errors": [
-    "WBGT: 静岡のWBGT実況値を取得できませんでした: 429 Client Error:  for url: https://www.wbgt.env.go.jp/api/v1/getSurveyData?data_type=0&location_type=1&wbgt_nos=50331&date_from=20261216003247&date_to=20261216123247"
+    "WBGT: 静岡のWBGT実況値を取得できませんでした: "
   ]
 }
