@@ -7,13 +7,13 @@
     "wbgt": "環境省"
   },
   "temperature": 11.6,
-  "humidity": 72.0,
-  "weatherObservedAt": "2026-12-19T04:40:00+09:00",
+  "humidity": 74.0,
+  "weatherObservedAt": "2026-12-19T08:00:00+09:00",
   "wbgt": 22.0,
   "wbgtObservedAt": "2026-10-22T00:00:00+09:00",
   "wbgtClass": 1,
   "wbgtQuality": 4.0,
-  "updatedAt": "2026-12-19T04:47:40+09:00",
+  "updatedAt": "2026-12-19T08:07:57+09:00",
   "errors": [
     "WBGT: 静岡のWBGT実況値を取得できませんでした: "
   ]
